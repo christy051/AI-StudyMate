@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 venv/
 .env
 __pycache__/
 *.pyc
-=======
-# GitHub's default ignore rules
->>>>>>> origin/main
